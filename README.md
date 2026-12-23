@@ -10,7 +10,7 @@ Images used in the Aquila charter fleet newsletter (Synergy Yacht Sales & Consul
 
 - aquila46.jpeg — Aquila 46 Yacht
 - aquila50.jpeg — Aquila 50 Yacht
-- athenian-450.webp — Athenian 450 (webp: not all mail clients render it)
+- athenian-450.jpg — Athenian 450
 - catama.jpeg — power catamaran
 - powercatama.jpeg — power catamaran
 - synergy-logo.jpeg — Synergy logo
